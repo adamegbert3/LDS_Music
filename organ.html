@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LDS Organ Hymns</title>
+    <style>
+        /* --- CSS STYLES --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            margin: 0;
+            padding: 20px;
+            height: 100vh;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 { margin: 0 0 5px 0; font-size: 1.5rem; text-align: center; }
+        p.subtitle { margin: 0 0 20px 0; color: #86868b; text-align: center; }
+
+        /* Main Layout */
+        .main-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-grow: 1;
+            width: 100%;
+            height: calc(100vh - 100px);
+        }
+
+        /* Player & Lyrics Section */
+        .player-section {
+            flex: 2;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* List Section */
+        .list-section {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            max-height: 100%;
+        }
+
+        /* Search */
+        .search-wrapper {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            background: #fff;
+        }
+
+        #searchInput {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        /* Song List */
+        #hymn-list { overflow-y: auto; flex-grow: 1; }
+
+        .hymn-item {
+            padding: 12px 15px;
+            border-bottom: 1px solid #f0f0f0;
+            cursor: pointer;
+            transition: background 0.2s;
+            font-size: 0.95rem;
+        }
+        .hymn-item:hover { background-color: #f0f8ff; }
+        .hymn-item.active { background-color: #e6f3ff; border-left: 4px solid #0071e3; font-weight: 600; }
+
+        /* Video */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            background: #000;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            flex-shrink: 0;
+        }
+        iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        /* Lyrics */
+        .lyrics-box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-grow: 1;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            line-height: 1.6;
+            color: #333;
+            font-size: 1.05rem;
+            border: 1px solid #e5e5e5;
+        }
+        .no-lyrics { color: #999; font-style: italic; }
+
+        @media (max-width: 768px) {
+            body { height: auto; display: block; }
+            .main-container { height: auto; flex-direction: column; }
+            .list-section { height: 400px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>LDS Hymn Index</h1>
+    <p class="subtitle">Organ Accompaniment & Lyrics</p>
+
+    <div class="main-container">
+        <div class="player-section">
+            <div class="video-container">
+                <iframe id="player" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+            <div id="lyrics-display" class="lyrics-box">
+                <span class="no-lyrics">Select a hymn to see lyrics...</span>
+            </div>
+        </div>
+
+        <div class="list-section">
+            <div class="search-wrapper">
+                <input type="text" id="searchInput" placeholder="Search by number or title..." onkeyup="filterHymns()">
+            </div>
+            <div id="hymn-list"></div>
+        </div>
+    </div>
+
+    <script src="hymns.js"></script>
+
+    <script>
+        // Check if data loaded correctly
+        if (typeof hymnMap === 'undefined') {
+            alert("Error: Could not load hymns.js! Make sure the file is in the same folder.");
+        }
+
+        const listContainer = document.getElementById('hymn-list');
+        const searchInput = document.getElementById('searchInput');
+        const player = document.getElementById('player');
+        const lyricsDisplay = document.getElementById('lyrics-display');
+
+        // --- INITIAL RENDER ---
+        renderList(hymnMap);
+
+        // --- FUNCTIONS ---
+        function renderList(map, filter = "") {
+            listContainer.innerHTML = "";
+            const filterText = filter.toLowerCase();
+            const sortedKeys = Object.keys(map).sort((a, b) => parseInt(a) - parseInt(b));
+
+            sortedKeys.forEach(key => {
+                const hymn = map[key];
+                const displayText = hymn.title;
+
+                if (displayText.toLowerCase().includes(filterText) || key.includes(filterText)) {
+                    const item = document.createElement('div');
+                    item.className = 'hymn-item';
+                    item.innerText = displayText;
+                    item.onclick = () => playHymn(key);
+                    listContainer.appendChild(item);
+                }
+            });
+        }
+
+        function filterHymns() {
+            renderList(hymnMap, searchInput.value);
+        }
+
+        function playHymn(key) {
+            const hymn = hymnMap[key];
+            player.src = `https://www.youtube.com/embed/${hymn.id}?autoplay=1&rel=0`;
+
+            if (hymn.lyrics) {
+                lyricsDisplay.innerText = hymn.lyrics;
+                lyricsDisplay.classList.remove('no-lyrics');
+            } else {
+                lyricsDisplay.innerHTML = `<span class="no-lyrics">Lyrics not added for this hymn yet.<br>Add them in hymns.js!</span>`;
+            }
+
+            const allItems = document.querySelectorAll('.hymn-item');
+            allItems.forEach(item => {
+                item.classList.remove('active');
+                if(item.innerText.includes(`(#${key})`)) item.classList.add('active');
+            });
+        }
+    </script>
+</body>
+</html>
