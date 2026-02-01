@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LDS Organ Hymns</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="trivia.js"></script>
+    <script src="page.js"></script>
+</head>
+<body>
+
+    <h1>LDS Hymn Index</h1>
+    <p class="subtitle">Organ Accompaniment & Lyrics</p>
+
+    <div class="main-container">
+        <div class="player-section">
+            <div class="video-container">
+                <iframe id="player" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+
+            <div id="trivia-box" class="trivia-container" style="display: none;">
+            <span class="trivia-icon">💡</span>
+            <span id="trivia-text"></span>
+        </div>
+            
+            <div class="lyrics-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+                <strong>Lyrics</strong>
+                <button id="projectBtn" onclick="openProjectorMode()" disabled>📺 Project Lyrics</button>
+            </div>
+
+            <div id="lyrics-display" class="lyrics-box">
+                <span class="no-lyrics">Select a hymn to see lyrics...</span>
+            </div>
+
+            <div id="info-box" class="info-container" style="display: none;">
+                <span class="info-icon">📖</span>
+                <span id="scripture-text"></span>
+            </div>
+        </div>
+
+        <div class="list-section">
+            <div class="search-wrapper">
+                <input type="text" id="searchInput" placeholder="Search by number or title..." onkeyup="filterHymns()">
+                <button class="random-btn" onclick="playRandomHymn()">🎲 Random</button>
+            </div>
+            <div id="hymn-list"></div>
+        </div>
+    </div>
+
+    <div id="projectorModal" class="modal">
+        <span class="close-modal" onclick="closeProjectorMode()">&times;</span>
+        <div id="modalLyricsContent" class="modal-content"></div>
+    </div>
+
+    <script src="hymns.js"></script>
+
+    <script>
+        // Check if data loaded
+        if (typeof hymnMap === 'undefined') {
+            alert("Error: Could not load hymns.js! Make sure the file is in the same folder.");
+        }
+        // --- NEW: MERGE TRIVIA DATA ---
+        // This takes the facts from trivia.js and puts them into the hymnMap
+        if (typeof triviaData !== 'undefined') {
+            Object.keys(triviaData).forEach(id => {
+                if (hymnMap[id]) {
+                    hymnMap[id].history = triviaData[id];
+                }
+            });
+        }
+        const listContainer = document.getElementById('hymn-list');
+        const searchInput = document.getElementById('searchInput');
+        const player = document.getElementById('player');
+        const lyricsDisplay = document.getElementById('lyrics-display');
+        const projectBtn = document.getElementById('projectBtn');
+        const projectorModal = document.getElementById('projectorModal');
+        const modalContent = document.getElementById('modalLyricsContent');
+        const infoBox = document.getElementById('info-box');
+        const scriptureText = document.getElementById('scripture-text');
+
+        const triviaBox = document.getElementById('trivia-box');
+        const triviaText = document.getElementById('trivia-text');
+
+        // --- 1. FETCH & PARSE ON LOAD ---
+        fetch('all_lyrics.txt')
+            .then(response => response.text())
+            .then(text => {
+                parseLyrics(text);
+                console.log("Lyrics loaded.");
+            })
+            .catch(err => {
+                console.error("Could not load lyrics file:", err);
+            });
+
+        function parseLyrics(fullText) {
+            const lines = fullText.split('\n');
+            let currentHymnID = 0; // Start at 0
+            let captureMode = 'lyrics'; 
+
+            lines.forEach(line => {
+                const trimmed = line.trim();
+                if (!trimmed) return;
+
+                // Check for line starting with number: "59. Title" or "1. Verse"
+                const match = trimmed.match(/^(\d+)\.\s+(.*)/);
+
+                if (match) {
+                    const numberFound = parseInt(match[1]); // Convert "59" to 59
+                    
+                    // --- NEW LOGIC: SEQUENTIAL CHECK ---
+                    // A new song only starts if the number found is GREATER than the current song.
+                    // This prevents "1. Verse" from triggering "Hymn 1" when we are on Hymn 59.
+                    if (hymnMap[numberFound] && numberFound > currentHymnID) {
+                        
+                        currentHymnID = numberFound; // Update our tracker
+                        
+                        // Clear previous data to be safe
+                        hymnMap[currentHymnID].lyrics = ""; 
+                        hymnMap[currentHymnID].info = "";
+                        
+                        captureMode = 'lyrics';
+                        return; // This line is a title, so don't add it to lyrics
+                    }
+                }
+
+                // If we have a valid song open, add the text
+                if (currentHymnID > 0 && hymnMap[currentHymnID]) {
+                    
+                    // Check for "Info" section at the bottom
+                    if (trimmed === "Info" || trimmed.startsWith("Info")) {
+                        captureMode = 'info';
+                        return; 
+                    }
+
+                    if (captureMode === 'lyrics') {
+                        // Avoid adding [source] tags if they exist
+                        if (!trimmed.includes("[source")) {
+                            hymnMap[currentHymnID].lyrics += trimmed + "\n";
+                        }
+                    } else {
+                        // Add to Info/Scripture box
+                        hymnMap[currentHymnID].info += trimmed + " ";
+                    }
+                }
+            });
+        }
+
+        // --- INITIAL RENDER ---
+        renderList(hymnMap);
+
+        // --- FUNCTIONS ---
+        function renderList(map, filter = "") {
+            listContainer.innerHTML = "";
+            const filterText = filter.toLowerCase();
+            const sortedKeys = Object.keys(map).sort((a, b) => parseInt(a) - parseInt(b));
+
+            sortedKeys.forEach(key => {
+                const hymn = map[key];
+                const displayText = hymn.title;
+
+                if (displayText.toLowerCase().includes(filterText) || key.includes(filterText)) {
+                    const item = document.createElement('div');
+                    item.className = 'hymn-item';
+                    item.innerText = displayText;
+                    item.id = `hymn-item-${key}`; 
+                    item.onclick = () => playHymn(key);
+                    listContainer.appendChild(item);
+                }
+            });
+        }
+
+        function filterHymns() {
+            renderList(hymnMap, searchInput.value);
+        }
+
+        function playHymn(key) {
+            const hymn = hymnMap[key];
+            player.src = `https://www.youtube.com/embed/${hymn.id}?autoplay=1&rel=0`;
+
+            // 1. Lyrics
+            if (hymn.lyrics && hymn.lyrics.length > 5) {
+                lyricsDisplay.innerText = hymn.lyrics;
+                lyricsDisplay.classList.remove('no-lyrics');
+                projectBtn.disabled = false;
+                modalContent.innerText = hymn.lyrics;
+            } else {
+                lyricsDisplay.innerHTML = `<span class="no-lyrics">There have not been lyrics added for #${key}.</span>`;
+                projectBtn.disabled = true;
+            }
+
+            // 2. Info / Scriptures
+            if (hymn.info && hymn.info.length > 5) {
+                scriptureText.innerText = hymn.info;
+                infoBox.style.display = "flex";
+            } else {
+                infoBox.style.display = "none";
+            }
+            
+            // PASTE THIS HERE (Step 3):
+    if (triviaBox) {
+        if (hymn.history) {
+            triviaText.innerText = hymn.history;
+            triviaBox.style.display = "flex";
+        } else {
+            triviaBox.style.display = "none";
+        }
+    }
+        }
+
+        // --- MODAL & BUTTONS ---
+        function playRandomHymn() {
+            const keys = Object.keys(hymnMap);
+            if (keys.length === 0) return;
+            const randomKey = keys[Math.floor(Math.random() * keys.length)];
+            searchInput.value = "";
+            renderList(hymnMap);
+            playHymn(randomKey);
+        }
+
+        function openProjectorMode() { projectorModal.style.display = "flex"; }
+        function closeProjectorMode() { projectorModal.style.display = "none"; }
+        window.onclick = function(event) {
+            if (event.target == projectorModal) closeProjectorMode();
+        }
+    </script>
+</body>
+</html>

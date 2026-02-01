@@ -4,360 +4,47 @@
         const hymnMap = {
     "1": {
         "title": "(#1) The Morning Breaks (LDS Hymns - organ instrumental)",
-        "id": "Eq1ElejGubY",
-        "lyrics": `
-            1.
-            The morning breaks, the shadows flee;
-            Lo, Zion’s standard is unfurled!
-            The dawning of a brighter day,
-            The dawning of a brighter day
-            Majestic rises on the world.
-            2.
-            The clouds of error disappear
-            Before the rays of truth divine;
-            The glory bursting from afar,
-            The glory bursting from afar
-            Wide o’er the nations soon will shine.
-            3.
-            The Gentile fulness now comes in,
-            And Israel’s blessings are at hand.
-            Lo, Judah’s remnant, cleansed from sin,
-            Lo, Judah’s remnant, cleansed from sin,
-            Shall in their promised Canaan stand.
-            4.
-            Jehovah speaks! Let earth give ear,
-            And Gentile nations turn and live.
-            His mighty arm is making bare,
-            His mighty arm is making bare
-            His cov’nant people to receive.
-            5.
-            —Angels from heav’n and truth from earth
-            Have met, and both have record borne;
-            Thus Zion’s light is bursting forth,
-            Thus Zion’s light is bursting forth
-            To bring her ransomed children home.`
+        "id": "Eq1ElejGubY"
     },
     "2": {
         "title": "(#2) The Spirit of God (LDS Hymns - organ instrumental)",
-        "id": "N8fhHF6tSZU",
-        "lyrics": `
-        1.
-        The Spirit of God like a fire is burning!
-        The latter-day glory begins to come forth;
-        The visions and blessings of old are returning,
-        And angels are coming to visit the earth.
-        We’ll sing and we’ll shout with the armies of heaven,
-        Hosanna, hosanna to God and the Lamb!
-        Let glory to them in the highest be given,
-        Henceforth and forever, Amen and amen!
-        2.
-        The Lord is extending the Saints’ understanding,
-        Restoring their judges and all as at first.
-        The knowledge and power of God are expanding;
-        The veil o’er the earth is beginning to burst.
-        We’ll sing and we’ll shout with the armies of heaven,
-        Hosanna, hosanna to God and the Lamb!
-        Let glory to them in the highest be given,
-        Henceforth and forever, Amen and amen!
-        3.
-        We’ll call in our solemn assemblies in spirit,
-        To spread forth the kingdom of heaven abroad,
-        That we through our faith may begin to inherit
-        The visions and blessings and glories of God.
-        We’ll sing and we’ll shout with the armies of heaven,
-        Hosanna, hosanna to God and the Lamb!
-        Let glory to them in the highest be given,
-        Henceforth and forever, Amen and amen!
-        4.
-        How blessed the day when the lamb and the lion
-        Shall lie down together without any ire,
-        And Ephraim be crowned with his blessing in Zion,
-        As Jesus descends with his chariot of fire!
-        We’ll sing and we’ll shout with the armies of heaven,
-        Hosanna, hosanna to God and the Lamb!
-        Let glory to them in the highest be given,
-        Henceforth and forever, Amen and amen!`
-
+        "id": "N8fhHF6tSZU"
     },
     "3": {
         "title": "(#3) Now Let Us Rejoice (LDS Hymns - organ instrumental)",
-        "id": "WQFi3sO8QNM",
-        "lyrics": `
-        1.
-        Now let us rejoice in the day of salvation.
-        No longer as strangers on earth need we roam.
-        Good tidings are sounding to us and each nation,
-        And shortly the hour of redemption will come,
-        When all that was promised the Saints will be given,
-        And none will molest them from morn until ev’n,
-        And earth will appear as the Garden of Eden,
-        And Jesus will say to all Israel, “Come home.”
-        2.
-        We’ll love one another and never dissemble
-        But cease to do evil and ever be one.
-        And when the ungodly are fearing and tremble,
-        We’ll watch for the day when the Savior will come,
-        When all that was promised the Saints will be given,
-        And none will molest them from morn until ev’n,
-        And earth will appear as the Garden of Eden,
-        And Jesus will say to all Israel, “Come home.”
-        3.
-        In faith we’ll rely on the arm of Jehovah
-        To guide thru these last days of trouble and gloom,
-        And after the scourges and harvest are over,
-        We’ll rise with the just when the Savior doth come.
-        Then all that was promised the Saints will be given,
-        And they will be crown’d with the angels of heav’n,
-        And earth will appear as the Garden of Eden,
-        And Christ and his people will ever be one.`
+        "id": "WQFi3sO8QNM"
     },
     "4": {
         "title": "(#4) Truth Eternal - (LDS Hymns - organ instrumental)",
-        "id": "NqsOmDB4CSk",
-        "lyrics": `
-        1.
-        Truth eternal, truth divine,
-        In thine ancient fulness shine!
-        Burst the fetters of the mind
-        From the millions of mankind!
-        2.
-        Truth again restored to earth,
-        Opened with a prophet’s birth.
-        Priests of heaven’s royal line
-        Bear the keys of truth divine!
-        3.
-        Truth shall triumph as the light
-        Chases far the misty night.
-        Endless ages own its sway,
-        Clad in everlasting day.`
+        "id": "NqsOmDB4CSk"
     },
     "5": {
         "title": "(#5) High On The Mountain Top (LDS Hymns - organ instrumental)",
-        "id": "xELsakOh3Uc",
-        "lyrics": `
-        1.
-        High on the mountain top
-        A banner is unfurled.
-        Ye nations, now look up;
-        It waves to all the world.
-        In Deseret’s sweet, peaceful land,
-        On Zion’s mount behold it stand!
-        2.
-        For God remembers still
-        His promise made of old
-        That he on Zion’s hill
-        Truth’s standard would unfold!
-        Her light should there attract the gaze
-        Of all the world in latter days.
-        3.
-        His house shall there be reared,
-        His glory to display,
-        And people shall be heard
-        In distant lands to say:
-        We’ll now go up and serve the Lord,
-        Obey his truth and learn his word.
-        4.
-        For there we shall be taught
-        The law that will go forth,
-        With truth and wisdom fraught,
-        To govern all the earth.
-        Forever there his ways we’ll tread,
-        And save ourselves with all our dead.`
+        "id": "xELsakOh3Uc"
     },
     "6": {
         "title": "(#6) Redeemer of Israel (LDS Hymns - organ instrumental)",
-        "id": "piC9wz8PMr8",
-        "lyrics": `
-        1.
-        Redeemer of Israel,
-        Our only delight,
-        On whom for a blessing we call,
-        Our shadow by day
-        And our pillar by night,
-        Our King, our Deliv’rer, our all!
-        2.
-        We know he is coming
-        To gather his sheep
-        And lead them to Zion in love,
-        For why in the valley
-        Of death should they weep
-        Or in the lone wilderness rove?
-        3.
-        How long we have wandered
-        As strangers in sin
-        And cried in the desert for thee!
-        Our foes have rejoiced
-        When our sorrows they’ve seen,
-        But Israel will shortly be free.
-        4.
-        As children of Zion,
-        Good tidings for us.
-        The tokens already appear.
-        Fear not, and be just,
-        For the kingdom is ours.
-        The hour of redemption is near.
-        5.
-        Restore, my dear Savior,
-        The light of thy face;
-        Thy soul-cheering comfort impart;
-        And let the sweet longing
-        For thy holy place
-        Bring hope to my desolate heart.
-        6.
-        He looks! and ten thousands
-        Of angels rejoice,
-        And myriads wait for his word;
-        He speaks! and eternity,
-        Filled with his voice,
-        Re-echoes the praise of the Lord.`
+        "id": "piC9wz8PMr8"
     },
     "7": {
         "title": "(#7) Israel, Israel, God Is Calling (LDS Hymns - organ instrumental)",
-        "id": "kHdPjbV1vTE",
-        "lyrics": `
-        1.
-        Israel, Israel, God is calling,
-        Calling thee from lands of woe.
-        Babylon the great is falling;
-        God shall all her tow’rs o’erthrow.
-        Come to Zion, come to Zion
-        Ere his floods of anger flow.
-        Come to Zion, come to Zion
-        Ere his floods of anger flow.
-        2.
-        Israel, Israel, God is speaking.
-        Hear your great Deliv’rer’s voice!
-        Now a glorious morn is breaking
-        For the people of his choice.
-        Come to Zion, come to Zion,
-        And within her walls rejoice.
-        Come to Zion, come to Zion,
-        And within her walls rejoice.
-        3.
-        Israel, angels are descending
-        From celestial worlds on high,
-        And to man their pow’r extending,
-        That the Saints may homeward fly.
-        Come to Zion, come to Zion,
-        For your coming Lord is nigh.
-        Come to Zion, come to Zion,
-        For your coming Lord is nigh.
-        4.
-        Israel! Israel! Canst thou linger
-        Still in error’s gloomy ways?
-        Mark how judgment’s pointing finger
-        Justifies no vain delays.
-        Come to Zion, come to Zion!
-        Zion’s walls shall ring with praise.
-        Come to Zion, come to Zion!
-        Zion’s walls shall ring with praise.`
+        "id": "kHdPjbV1vTE"
     },
     "8": {
         "title": "(#8) Awake and Arise (LDS Hymns - organ instrumental)",
-        "id": "cRg3FDKQqrk",
-        "lyrics": `
-        1.
-        Awake and arise, O ye slumbering nations!
-        The heavens have opened their portals again.
-        The last and the greatest of all dispensations
-        Has burst like a dawn o’er the children of men!
-        2.
-        The dream of the poet, the crown of the ages,
-        The time which the prophets of Israel foretold,
-        That glorious day only dreamed by the sages
-        Is yours, O ye slumbering nations; behold!
-        3.
-        Oh, lift up your voices in song and in story.
-        Let banners of peace in all lands be unfurled,
-        For truth, heaven-born, in its beauty and glory
-        Is marching triumphantly over the world.`
+        "id": "cRg3FDKQqrk"
     },
     "9": {
         "title": "(#9) Come, Rejoice (LDS Hymns - organ instrumental)",
-        "id": "m-XEdxdr6aA",
-        "lyrics": `
-        1.
-        Come, rejoice, the King of glory
-        Speaks to earth again.
-        Gladsome words ring out from heaven,
-        Joyous, wondrous strain.
-        Truth bursts forth in radiant light,
-        Showing all the path of right.
-        Shout hosanna to his name;
-        One and all his might proclaim.
-        2.
-        Angels, messengers from heaven,
-        Come to earth once more;
-        Bring to men the glorious gospel;
-        Priceless truths restore.
-        Let all hear who live today!
-        This is life, the truth, the way.
-        Shout hosanna to his name;
-        One and all his might proclaim.
-        3.
-        Great, oh, great is Christ our Savior.
-        None can stay his hand.
-        Now he brings to us salvation,
-        Cheering ev’ry land.
-        Sing, rejoice, the King of love
-        Speaks to earth from heav’n above.
-        Shout hosanna to his name;
-        One and all his might proclaim.`
+        "id": "m-XEdxdr6aA"
     },
     "10": {
         "title": "(#10) Come, Sing to the Lord (LDS Hymns - organ instrumental)",
-        "id": "zQcEU53rCVU",
-        "lyrics": `
-        1.
-        Come, sing to the Lord, his name to praise.
-        He in these latter days did raise
-        A prophet to his name,
-        The blessed gospel to restore.
-        Come, sing to the Lord, his name adore!
-        2.
-        The prophets of old beheld this day,
-        Its glory told in wondrous lay.
-        They saw our prophet dear,
-        Who times of fulness ushered in.
-        Come, sing to the Lord, his praises ring!
-        3.
-        The keys of the priesthood of our Lord
-        To us in fulness are restored,
-        Their blessings to bestow,
-        And pow’rs divine are manifest.
-        Come, sing to the Lord, his name be blessed!`
+        "id": "zQcEU53rCVU"
     },
     "11": {
         "title": "(#11) What Was Witnessed in the Heavens? (LDS Hymns - organ instrumental)",
-        "id": "aZvlONiuSJ4",
-        "lyrics": `
-        1.
-        What was witnessed in the heavens?
-        Why, an angel earthward bound.
-        Had he something with him bringing?
-        Yes, the gospel, joyful sound!
-        It was to be preached in power
-        On the earth, the angel said,
-        To all men, all tongues and nations
-        That upon its face are spread.
-        2.
-        Had we not before the gospel?
-        Yes, it came of old to men.
-        Then what is this latter gospel?
-        ’Tis the first one come again.
-        This was preached by Paul and Peter
-        And by Jesus Christ, the Head.
-        This we latter Saints are preaching;
-        We their footsteps wish to tread.
-        3.
-        Where so long has been the gospel?
-        Did it pass from earth away?
-        Yes, ’twas taken back to heaven
-        Till should dawn a brighter day.
-        What became of those departed,
-        Knowing not the gospel plan?
-        In the spirit world they’ll hear it;
-        God is just to ev’ry man.`
+        "id": "aZvlONiuSJ4"
     },
     "12": {
         "title": "(#12) 'Twas Witnessed in the Morning Sky (LDS Hymns - organ instrumental)",
@@ -365,980 +52,115 @@
     },
     "13": {
         "title": "(#13) An Angel from on High (LDS Hymns - organ instrumental)",
-        "id": "sVFGvOkawR8",
-        "lyrics": `
-        1.
-        An angel from on high
-        The long, long silence broke;
-        Descending from the sky,
-        These gracious words he spoke:
-        Lo! in Cumorah’s lonely hill
-        A sacred record lies concealed.
-        Lo! in Cumorah’s lonely hill
-        A sacred record lies concealed.
-        2.
-        Sealed by Moroni’s hand,
-        It has for ages lain
-        To wait the Lord’s command,
-        From dust to speak again.
-        It shall again to light come forth
-        To usher in Christ’s reign on earth.
-        It shall again to light come forth
-        To usher in Christ’s reign on earth.
-        3.
-        It speaks of Joseph’s seed
-        And makes the remnant known
-        Of nations long since dead,
-        Who once had dwelt alone.
-        The fulness of the gospel, too,
-        Its pages will reveal to view.
-        The fulness of the gospel, too,
-        Its pages will reveal to view.
-        4.
-        The time is now fulfilled,
-        The long-expected day;
-        Let earth obedience yield
-        And darkness flee away.
-        Remove the seals; be wide unfurled
-        Its light and glory to the world.
-        Remove the seals; be wide unfurled
-        Its light and glory to the world.
-        5.
-        Lo! Israel filled with joy
-        Shall now be gathered home,
-        Their wealth and means employ
-        To build Jerusalem,
-        While Zion shall arise and shine
-        And fill the earth with truth divine.
-        While Zion shall arise and shine
-        And fill the earth with truth divine.`
+        "id": "sVFGvOkawR8"
     },
     "14": {
         "title": "(#14) Sweet Is the Peace the Gospel Brings (LDS Hymns - organ instrumental)",
-        "id": "G8L9GdDhF0Y",
-        "lyrics": `
-        1.
-        Sweet is the peace the gospel brings
-        To seeking minds and true.
-        With light refulgent on its wings,
-        It clears the human view.
-        2.
-        Its laws and precepts are divine
-        And show a Father’s care.
-        Transcendent love and mercy shine
-        In each injunction there.
-        3.
-        Faithless tradition flees its pow’r,
-        And unbelief gives way.
-        The gloomy clouds, which used to low’r,
-        Submit to reason’s sway.
-        4.
-        May we who know the sacred Name
-        From every sin depart.
-        Then will the Spirit’s constant flame
-        Preserve us pure in heart.
-        5.
-        Ere long the tempter’s power will cease,
-        And sin no more annoy,
-        No wrangling sects disturb our peace,
-        Or mar our heartfelt joy.
-        6.
-        That which we have in part received
-        Will be in part no more,
-        For he in whom we all believe
-        To us will all restore.
-        7.
-        In patience, then, let us possess
-        Our souls till he appear.
-        On to our mark of calling press;
-        Redemption draweth near.`
+        "id": "G8L9GdDhF0Y"
     },
     "15": {
         "title": "(#15) I Saw a Mighty Angel Fly (LDS Hymns - organ instrumental)",
-        "id": "Wqe6DoNXfZI",
-        "lyrics": `
-        1.
-        I saw a mighty angel fly;
-        To earth he bent his way,
-        A message bearing from on high
-        To cheer the sons of day.
-        Truth is the message which he bears,
-        The gospel’s joyful sound,
-        To calm our doubts, to chase our fears,
-        And make our joys abound.
-        2.
-        He cries, and with a mighty voice;
-        Ye nations lend an ear,
-        And isles and continents rejoice:
-        The great Redeemer’s near!
-        He cries; let ev’ry ear attend,
-        And thrones and empires all!
-        Fear God, and make the Lord your friend,
-        The King, the Lord of all!
-        3.
-        Fear God, who made the water pure,
-        The heavens, sea, and land.
-        His judgment will be swift and sure;
-        The day is nigh at hand.
-        Then, all ye people, worship God;
-        Give glory to his name!
-        To spread these tidings far abroad
-        The holy angel came.`
+        "id": "Wqe6DoNXfZI"
     },
     "16": {
         "title": "(#16) What Glorious Scenes Mine Eyes Behold (LDS Hymns - organ instrumental)",
-        "id": "GPiN_Yw8rtA",
-        "lyrics": `
-        1.
-        What glorious scenes mine eyes behold!
-        What wonders burst upon my view!
-        When Ephraim’s records I unfold,
-        All things appear divinely new.
-        All things appear divinely new.
-        2.
-        Good news to earth have angels borne,
-        Which fills our souls with joy and peace.
-        Good tidings comfort those who mourn
-        And bring the captive full release,
-        And bring the captive full release.
-        3.
-        The scattered sheep, who once were sold
-        In darkness o’er the mountains far,
-        Shall now return unto their fold
-        And there their waiting hearts prepare,
-        And there their waiting hearts prepare.
-        4.
-        Now Israel, long oppressed and grieved
-        In ev’ry land, in ev’ry clime,
-        Shall hear the word of God and live;
-        This is the time, the chosen time.
-        This is the time, the chosen time.`
+        "id": "GPiN_Yw8rtA"
     },
     "17": {
         "title": "(#17) Awake, Ye Saints of God, Awake! (LDS Hymns - organ instrumental)",
-        "id": "BpNjV_PthTo",
-        "lyrics": `
-        1.
-        Awake, ye Saints of God, awake!
-        Call on the Lord in mighty prayer
-        That he will Zion’s bondage break
-        And bring to naught the tempter’s snare,
-        And bring to naught the tempter’s snare.
-        2.
-        Tho Zion’s foes have counseled deep,
-        Although they bind with fetters strong,
-        The God of Jacob does not sleep;
-        His vengeance will not slumber long;
-        His vengeance will not slumber long.
-        3.
-        With constant faith and fervent prayer,
-        With deep humility of soul,
-        With steadfast mind and heart, prepare
-        To see th’eternal purpose roll,
-        To see th’eternal purpose roll.
-        4.
-        Awake to righteousness; be one,
-        Or, saith the Lord, “Ye are not mine!”
-        Yea, like the Father and the Son,
-        Let all the Saints in union join.
-        Let all the Saints in union join.`
+        "id": "BpNjV_PthTo"
     },
     "18": {
         "title": "(#18) The Voice of God Again Is Heard (LDS Hymns - organ instrumental)",
-        "id": "zS2P3uSJuNM",
-        "lyrics": `
-        1.
-        The voice of God again is heard.
-        The silence has been broken.
-        The curse of darkness is withdrawn.
-        The Lord from heav’n has spoken.
-        Rejoice, ye living and ye dead!
-        Rejoice, for your salvation
-        Begins anew this happy morn
-        Of final dispensation.
-        2.
-        O messengers of truth, go forth,
-        Proclaim the gospel story,
-        Go forth the nations to prepare
-        To greet the King of glory.
-        We shout hosanna, shout again,
-        Till all creation blending
-        Shall join in one great, grand amen
-        Of anthems never ending.`
+        "id": "zS2P3uSJuNM"
     },
     "19": {
         "title": "(#19) We Thank Thee, O God, for a Prophet (LDS Hymns - organ instrumental)",
-        "id": "dyq-Vylcmjo",
-        "lyrics": `
-        1.
-        We thank thee, O God, for a prophet
-        To guide us in these latter days.
-        We thank thee for sending the gospel
-        To lighten our minds with its rays.
-        We thank thee for every blessing
-        Bestowed by thy bounteous hand.
-        We feel it a pleasure to serve thee
-        And love to obey thy command.
-        2.
-        When dark clouds of trouble hang o’er us
-        And threaten our peace to destroy,
-        There is hope smiling brightly before us,
-        And we know that deliv’rance is nigh.
-        We doubt not the Lord nor his goodness.
-        We’ve proved him in days that are past.
-        The wicked who fight against Zion
-        Will surely be smitten at last.
-        3.
-        We’ll sing of his goodness and mercy.
-        We’ll praise him by day and by night,
-        Rejoice in his glorious gospel,
-        And bask in its life-giving light.
-        Thus on to eternal perfection
-        The honest and faithful will go,
-        While they who reject this glad message
-        Shall never such happiness know.`
+        "id": "dyq-Vylcmjo"
     },
     "20": {
         "title": "(#20) God of Power, God of Right (LDS Hymns - organ instrumental)",
-        "id": "Eb_a6yL_TiE",
-        "lyrics": `
-        1.
-        God of power, God of right,
-        Guide us with thy priesthood’s might.
-        Forge our souls in living fire;
-        Shape them to thy great desire.
-        2.
-        God of wisdom, God of truth,
-        Take us in our eager youth;
-        Lift us step by step to thee
-        Thru an endless ministry.
-        3.
-        God of mercy, God of love,
-        Let thy Spirit, like the dove,
-        Touch and humble, teach and bless,
-        As we serve in holiness.`
+        "id": "Eb_a6yL_TiE"
     },
     "21": {
         "title": "(#21) Come, Listen to a Prophet's Voice (LDS Hymns - organ instrumental)",
-        "id": "gDcF_0KJBfA",
-        "lyrics": `
-        1.
-        Come, listen to a prophet’s voice,
-        And hear the word of God,
-        And in the way of truth rejoice,
-        And sing for joy aloud.
-        We’ve found the way the prophets went
-        Who lived in days of yore.
-        Another prophet now is sent
-        This knowledge to restore.
-        2.
-        The gloom of sullen darkness spread
-        Thru earth’s extended space
-        Is banished by our living Head,
-        And God has shown his face.
-        Thru erring schemes in days now past
-        The world has gone astray;
-        Yet Saints of God have found at last
-        The straight and narrow way.
-        3.
-        ’Tis not in man they put their trust
-        Nor on his arm rely.
-        Full well assured, all are accursed
-        Who Jesus Christ deny.
-        The Savior to his people saith,
-        “Let all my words obey,
-        And signs shall follow living faith,
-        Down to the latest day.”
-        4.
-        Then heed the words of truth and light
-        That flow from fountains pure.
-        Yea, keep His law with all thy might
-        Till thine election’s sure,
-        Till thou shalt hear the holy voice
-        Assure eternal reign,
-        While joy and cheer attend thy choice,
-        As one who shall obtain.`
+        "id": "gDcF_0KJBfA"
     },
     "22": {
         "title": "(#22) We Listen to a Prophet's Voice (LDS Hymns - organ instrumental)",
-        "id": "8uvEVUNN0yY",
-        "lyrics": `
-        1.
-        We listen to a prophet’s voice and hear the Savior too.
-        With love he bids us do the work the Lord would have us do.
-        The Savior calls his chosen seer to preach the word of God,
-        That men might learn to find the path marked by the iron rod.
-        2.
-        In ev’ry land, in ev’ry tongue, our prophet will be heard;
-        How swiftly round the world his voice reveals the gospel word!
-        The sacred message that he brings will witness and agree
-        With ev’ry prophet called of God throughout earth’s history.
-        3.
-        Hosanna! Let our praise ascend unto the Savior’s throne;
-        Rejoice! The prophet has confirmed that by Him we are known.
-        Attend, ye earth! The prophet speaks; come listen and obey.
-        He is the man who holds the keys of priesthood pow’r today.`
+        "id": "8uvEVUNN0yY"
     },
     "23": {
         "title": "(#23) We Ever Pray for Thee (LDS Hymns - organ instrumental)",
-        "id": "J_KYHPiGLmI",
-        "lyrics": `
-        1.
-        We ever pray for thee, our prophet dear,
-        That God will give to thee comfort and cheer;
-        As the advancing years furrow thy brow,
-        Still may the light within shine bright as now,
-        Still may the light within shine bright as now.
-        2.
-        We ever pray for thee with all our hearts,
-        That strength be given thee to do thy part,
-        To guide and counsel us from day to day,
-        To shed a holy light around our way,
-        To shed a holy light around our way.
-        3.
-        We ever pray for thee with fervent love;
-        And as the children’s prayer is heard above,
-        Thou shalt be ever blest, and God will give
-        All that is meet and best while thou shalt live,
-        All that is meet and best while thou shalt live.`
+        "id": "J_KYHPiGLmI"
     },
     "24": {
         "title": "(#24) God Bless Our Prophet Dear (LDS Hymns - organ instrumental)",
-        "id": "hQJ9jjrv-OI",
-        "lyrics": `
-        1.
-        God bless our prophet dear;
-        May health and comfort cheer
-        His noble heart.
-        His words with fire impress
-        On souls that thou wilt bless
-        To choose in righteousness
-        The better part.
-        2.
-        So shall thy kingdom spread,
-        As by thy prophets said,
-        From sea to sea.
-        Truth burns in ev’ry soul;
-        As one united whole,
-        We hasten to the goal
-        We long to see.
-        3.
-        Oh, may thy Saints be one,
-        Like Father and the Son,
-        Nor disagree.
-        United heart and hand,
-        So may we ever stand,
-        A firm and valiant band
-        Eternally.`
+        "id": "hQJ9jjrv-OI"
     },
     "25": {
         "title": "(#25) Now We'll Sing with One Accord (LDS Hymns - organ instrumental)",
-        "id": "RImtcrePRHk",
-        "lyrics": `
-        1.
-        Now we’ll sing with one accord,
-        For a prophet of the Lord,
-        Bringing forth his precious word,
-        Cheers the Saints as anciently.
-        When the world in darkness lay,
-        Lo! he sought the better way,
-        And he heard the Savior say,
-        “Go and prune my vineyard, son!”
-        2.
-        And an angel surely then,
-        For a blessing unto men,
-        Brought the priesthood back again
-        In its ancient purity.
-        Even Joseph he inspired;
-        Yea, his heart he truly fired
-        With the light that he desired
-        For the work of righteousness.
-        3.
-        And the Book of Mormon true,
-        With its cov’nant ever new,
-        For the Gentile and the Jew,
-        He translated sacredly.
-        God’s commandments to mankind,
-        For believing Saints designed,
-        And to bless the seeking mind,
-        Came to him from Jesus Christ.
-        4.
-        Precious are the years to come,
-        While the righteous gather home
-        For the great millennium,
-        When they’ll rest in blessedness.
-        Prudent in this world of woes,
-        They will triumph o’er their foes,
-        While the realm of Zion grows
-        Purer for eternity.`
+        "id": "RImtcrePRHk"
     },
     "26": {
         "title": "(#26) Joseph Smith's First Prayer - (LDS Hymns - organ instrumental)",
-        "id": "fkeEBoP7Acc",
-        "lyrics": `
-        1.
-        Oh, how lovely was the morning!
-        Radiant beamed the sun above.
-        Bees were humming, sweet birds singing,
-        Music ringing thru the grove,
-        When within the shady woodland
-        Joseph sought the God of love,
-        When within the shady woodland
-        Joseph sought the God of love.
-        2.
-        Humbly kneeling, sweet appealing—
-        ’Twas the boy’s first uttered prayer—
-        When the pow’rs of sin assailing
-        Filled his soul with deep despair;
-        But undaunted, still he trusted
-        In his Heav’nly Father’s care,
-        But undaunted, still he trusted
-        In his Heav’nly Father’s care.
-        3.
-        Suddenly a light descended,
-        Brighter far than noonday sun,
-        And a shining, glorious pillar
-        O’er him fell, around him shone,
-        While appeared two heav’nly beings,
-        God the Father and the Son,
-        While appeared two heav’nly beings,
-        God the Father and the Son.
-        4.
-        “Joseph, this is my Beloved;
-        Hear him!” Oh, how sweet the word!
-        Joseph’s humble prayer was answered,
-        And he listened to the Lord.
-        Oh, what rapture filled his bosom,
-        For he saw the living God,
-        Oh, what rapture filled his bosom,
-        For he saw the living God.`
+        "id": "fkeEBoP7Acc"
     },
     "27": {
         "title": "(#27) Praise to the Man (LDS Hymns - organ instrumental)",
-        "id": "bvwVgF0t0NA",
-        "lyrics": `
-        1.
-        Praise to the man who communed with Jehovah!
-        Jesus anointed that Prophet and Seer.
-        Blessed to open the last dispensation,
-        Kings shall extol him, and nations revere.
-        Hail to the Prophet, ascended to heaven!
-        Traitors and tyrants now fight him in vain.
-        Mingling with Gods, he can plan for his brethren;
-        Death cannot conquer the hero again.
-        2.
-        Praise to his mem’ry, he died as a martyr;
-        Honored and blest be his ever great name!
-        Long shall his blood, which was shed by assassins,
-        Plead unto heav’n while the earth lauds his fame.
-        Hail to the Prophet, ascended to heaven!
-        Traitors and tyrants now fight him in vain.
-        Mingling with Gods, he can plan for his brethren;
-        Death cannot conquer the hero again.
-        3.
-        Great is his glory and endless his priesthood.
-        Ever and ever the keys he will hold.
-        Faithful and true, he will enter his kingdom,
-        Crowned in the midst of the prophets of old.
-        Hail to the Prophet, ascended to heaven!
-        Traitors and tyrants now fight him in vain.
-        Mingling with Gods, he can plan for his brethren;
-        Death cannot conquer the hero again.
-        4.
-        Sacrifice brings forth the blessings of heaven;
-        Earth must atone for the blood of that man.
-        Wake up the world for the conflict of justice.
-        Millions shall know “Brother Joseph” again.
-        Hail to the Prophet, ascended to heaven!
-        Traitors and tyrants now fight him in vain.
-        Mingling with Gods, he can plan for his brethren;
-        Death cannot conquer the hero again.`
+        "id": "bvwVgF0t0NA"
     },
     "28": {
         "title": "(#28) Saints, Behold How Great Jehovah (LDS Hymns - organ instrumental)",
-        "id": "DxfdUnDXmKE",
-        "lyrics": `
-        1.
-        Saints, behold how great Jehovah
-        Hath his blessings on you shed.
-        Zion ev’rywhere is growing
-        As the gospel light is spread!
-        2.
-        Out of all past dispensations,
-        God is bringing into one
-        Ev’ry truth by prophets spoken,
-        For the last days have begun.
-        3.
-        Rise and lift up Zion’s standard;
-        Tell our Father’s children now:
-        Heaven’s blessed King approaches;
-        All men must before him bow.`
+        "id": "DxfdUnDXmKE"
     },
     "29": {
         "title": "(#29) A Poor Wayfaring Man of Grief (LDS Hymns - organ instrumental)",
-        "id": "eoywoRYtCts",
-        "lyrics": `
-        1.
-        A poor wayfaring Man of grief
-        Hath often crossed me on my way,
-        Who sued so humbly for relief
-        That I could never answer nay.
-        I had not pow’r to ask his name,
-        Whereto he went, or whence he came;
-        Yet there was something in his eye
-        That won my love; I knew not why.
-        2.
-        Once, when my scanty meal was spread,
-        He entered; not a word he spake,
-        Just perishing for want of bread.
-        I gave him all; he blessed it, brake,
-        And ate, but gave me part again.
-        Mine was an angel’s portion then,
-        For while I fed with eager haste,
-        The crust was manna to my taste.
-        3.
-        I spied him where a fountain burst
-        Clear from the rock; his strength was gone.
-        The heedless water mocked his thirst;
-        He heard it, saw it hurrying on.
-        I ran and raised the suff’rer up;
-        Thrice from the stream he drained my cup,
-        Dipped and returned it running o’er;
-        I drank and never thirsted more.
-        4.
-        ’Twas night; the floods were out; it blew
-        A winter hurricane aloof.
-        I heard his voice abroad and flew
-        To bid him welcome to my roof.
-        I warmed and clothed and cheered my guest
-        And laid him on my couch to rest,
-        Then made the earth my bed and seemed
-        In Eden’s garden while I dreamed.
-        5.
-        Stript, wounded, beaten nigh to death,
-        I found him by the highway side.
-        I roused his pulse, brought back his breath,
-        Revived his spirit, and supplied
-        Wine, oil, refreshment—he was healed.
-        I had myself a wound concealed,
-        But from that hour forgot the smart,
-        And peace bound up my broken heart.
-        6.
-        In pris’n I saw him next, condemned
-        To meet a traitor’s doom at morn.
-        The tide of lying tongues I stemmed,
-        And honored him ’mid shame and scorn.
-        My friendship’s utmost zeal to try,
-        He asked if I for him would die.
-        The flesh was weak; my blood ran chill,
-        But my free spirit cried, “I will!”
-        7.
-        Then in a moment to my view
-        The stranger started from disguise.
-        The tokens in his hands I knew;
-        The Savior stood before mine eyes.
-        He spake, and my poor name he named,
-        “Of me thou hast not been ashamed.
-        These deeds shall thy memorial be;
-        Fear not, thou didst them unto me.”`
-
+        "id": "eoywoRYtCts"
     },
     "30": {
         "title": "(#30) Come, Come, Ye Saints (LDS Hymns - organ instrumental)",
-        "id": "qkzcToYye1Y",
-        "lyrics": `
-        1.
-        Come, come, ye Saints, no toil nor labor fear;
-        But with joy wend your way.
-        Though hard to you this journey may appear,
-        Grace shall be as your day.
-        ’Tis better far for us to strive
-        Our useless cares from us to drive;
-        Do this, and joy your hearts will swell—
-        All is well! All is well!
-        2.
-        Why should we mourn or think our lot is hard?
-        ’Tis not so; all is right.
-        Why should we think to earn a great reward
-        If we now shun the fight?
-        Gird up your loins; fresh courage take.
-        Our God will never us forsake;
-        And soon we’ll have this tale to tell—
-        All is well! All is well!
-        3.
-        We’ll find the place which God for us prepared,
-        Far away in the West,
-        Where none shall come to hurt or make afraid;
-        There the Saints will be blessed.
-        We’ll make the air with music ring,
-        Shout praises to our God and King;
-        Above the rest these words we’ll tell—
-        All is well! All is well!
-        4.
-        And should we die before our journey’s through,
-        Happy day! All is well!
-        We then are free from toil and sorrow, too;
-        With the just we shall dwell!
-        But if our lives are spared again
-        To see the Saints their rest obtain,
-        Oh, how we’ll make this chorus swell—
-        All is well! All is well!`
+        "id": "qkzcToYye1Y"
     },
     "31": {
         "title": "(#31) O God, Our Help in Ages Past (LDS Hymns - organ instrumental)",
-        "id": "puj7tlmqTZM",
-        "lyrics": `
-        1.
-        O God, our help in ages past,
-        Our hope for years to come,
-        Our shelter from the stormy blast,
-        And our eternal home.
-        2.
-        Within the shadow of thy throne,
-        Still may we dwell secure.
-        Sufficient is thine arm alone,
-        And our defense is sure.
-        3.
-        Before the hills in order stood,
-        Or earth received her frame,
-        From everlasting thou art God,
-        To endless years the same.
-        4.
-        O God, our help in ages past,
-        Our hope for years to come,
-        Be thou our guide while life shall last
-        And our eternal home.`
+        "id": "puj7tlmqTZM"
     },
     "32": {
         "title": "(#32) The Happy Day at Last Has Come (LDS Hymns - organ instrumental)",
-        "id": "CwRoRrKvDyk",
-        "lyrics": `
-        1.
-        The happy day at last has come.
-        The truth restored is now made known.
-        The promised angel’s come again
-        To introduce Messiah’s reign.
-        2.
-        The gospel trump again is heard.
-        The truth from darkness has appeared.
-        The lands which long benighted lay
-        Have now beheld a glorious day:
-        3.
-        The day by prophets long foretold,
-        The day which Abram did behold,
-        The day that Saints desired so long,
-        When God his great work would perform,
-        4.
-        The day when Saints again shall hear
-        The voice of Jesus in their ear,
-        And angels, who above do reign,
-        Come down to speak again with men.`
+        "id": "CwRoRrKvDyk"
     },
     "33": {
         "title": "(#33) Our Mountain Home So Dear (LDS Hymns - organ instrumental)",
-        "id": "H42g0SbxZQk",
-        "lyrics": `
-        1.
-        Our mountain home so dear,
-        Where crystal waters clear
-        Flow ever free,
-        Flow ever free,
-        While thru the valleys wide
-        The flow’rs on ev’ry side,
-        Blooming in stately pride,
-        Are fair to see.
-        2.
-        We’ll roam the verdant hills
-        And by the sparkling rills
-        Pluck the wildflow’rs,
-        Pluck the wildflow’rs;
-        The fragrance on the air,
-        The landscape bright and fair,
-        And sunshine ev’rywhere
-        Make pleasant hours.
-        3.
-        In sylvan depth and shade,
-        In forest and in glade,
-        Where-e’er we pass,
-        Where-e’er we pass,
-        The hand of God we see
-        In leaf and bud and tree,
-        Or bird or humming bee,
-        Or blade of grass.
-        4.
-        The streamlet, flow’r, and sod
-        Bespeak the works of God;
-        And all combine,
-        And all combine,
-        With most transporting grace,
-        His handiwork to trace,
-        Thru nature’s smiling face,
-        In art divine.`
+        "id": "H42g0SbxZQk"
     },
     "34": {
         "title": "(#34) O Ye Mountains High (LDS Hymns - organ instrumental)",
-        "id": "SnuOmgzZaiQ",
-        "lyrics": `
-        1.
-        O ye mountains high, where the clear blue sky
-        Arches over the vales of the free,
-        Where the pure breezes blow and the clear streamlets flow,
-        How I’ve longed to your bosom to flee!
-        O Zion! dear Zion! land of the free,
-        Now my own mountain home, unto thee I have come;
-        All my fond hopes are centered in thee.
-        2.
-        Tho the great and the wise all thy beauties despise,
-        To the humble and pure thou art dear;
-        Tho the haughty may smile and the wicked revile,
-        Yet we love thy glad tidings to hear.
-        O Zion! dear Zion! home of the free,
-        Tho thou wert forced to fly to thy chambers on high,
-        Yet we’ll share joy and sorrow with thee.
-        3.
-        In thy mountain retreat, God will strengthen thy feet;
-        Without fear of thy foes thou shalt tread;
-        And their silver and gold, as the prophets have told,
-        Shall be brought to adorn thy fair head.
-        O Zion! dear Zion! home of the free,
-        Soon thy towers shall shine with a splendor divine,
-        And eternal thy glory shall be.
-        4.
-        Here our voices we’ll raise, and we’ll sing to thy praise,
-        Sacred home of the prophets of God.
-        Thy deliv’rance is nigh; thy oppressors shall die;
-        And thy land shall be freedom’s abode.
-        O Zion! dear Zion! land of the free,
-        In thy temples we’ll bend; all thy rights we’ll defend;
-        And our home shall be ever with thee.`
+        "id": "SnuOmgzZaiQ"
     },
     "35": {
         "title": "(#35) For the Strength of the Hills (LDS Hymns - organ instrumental)",
-        "id": "KGPqwGsBNA8",
-        "lyrics": `
-        1.
-        For the strength of the hills we bless thee,
-        Our God, our fathers’ God;
-        Thou hast made thy children mighty
-        By the touch of the mountain sod.
-        Thou hast led thy chosen Israel
-        To freedom’s last abode;
-        For the strength of the hills we bless thee,
-        Our God, our fathers’ God.
-        2.
-        At the hands of foul oppressors
-        We’ve borne and suffered long;
-        Thou hast been our help in weakness,
-        And thy pow’r hath made us strong.
-        Amid ruthless foes outnumbered
-        In weariness we trod;
-        For the strength of the hills we bless thee,
-        Our God, our fathers’ God.
-        3.
-        Thou hast led us here in safety
-        Where the mountain bulwark stands
-        As the guardian of the loved ones
-        Thou hast brought from many lands.
-        For the rock and for the river,
-        The valley’s fertile sod,
-        For the strength of the hills we bless thee,
-        Our God, our fathers’ God.
-        4.
-        We are watchers of a beacon
-        Whose light must never die;
-        We are guardians of an altar
-        ’Midst the silence of the sky.
-        Here the rocks yield founts of courage,
-        Struck forth as by thy rod;
-        For the strength of the hills we bless thee,
-        Our God, our fathers’ God.`
+        "id": "KGPqwGsBNA8"
     },
     "36": {
         "title": "(#36) They, the Builders of the Nation - LDS Hymns #36",
-        "id": "fTKlikLZU6M",
-        "lyrics": `
-        1.
-        They, the builders of the nation,
-        Blazing trails along the way;
-        Stepping-stones for generations
-        Were their deeds of ev’ry day.
-        Building new and firm foundations,
-        Pushing on the wild frontier,
-        Forging onward, ever onward,
-        Blessed, honored Pioneer!
-        2.
-        Service ever was their watchcry;
-        Love became their guiding star;
-        Courage, their unfailing beacon,
-        Radiating near and far.
-        Ev’ry day some burden lifted,
-        Ev’ry day some heart to cheer,
-        Ev’ry day some hope the brighter,
-        Blessed, honored Pioneer!
-        3.
-        As an ensign to the nation,
-        They unfurled the flag of truth,
-        Pillar, guide, and inspiration
-        To the hosts of waiting youth.
-        Honor, praise, and veneration
-        To the founders we revere!
-        List our song of adoration,
-        Blessed, honored Pioneer!`
+        "id": "fTKlikLZU6M"
     },
     "37": {
         "title": "(#37) The Wintry Day, Descending to Its Close (LDS Hymns - organ instrumental)",
-        "id": "RXrhLw_GO8M",
-        "lyrics": `
-        1.
-        The wintry day, descending to its close,
-        Invites all wearied nature to repose,
-        And shades of night are falling dense and fast,
-        Like sable curtains closing o’er the past.
-        Pale through the gloom the newly fallen snow
-        Wraps in a shroud the silent earth below
-        As tho ’twere mercy’s hand had spread the pall,
-        A symbol of forgiveness unto all.
-        2.
-        I cannot go to rest, but linger still
-        In meditation at my windowsill,
-        While, like the twinkling stars in heaven’s dome,
-        Come one by one sweet memories of home.
-        And wouldst thou ask me where my fancy roves
-        To reproduce the happy scenes it loves,
-        Where hope and memory together dwell
-        And paint the pictured beauties that I tell?
-        3.
-        Away beyond the prairies of the West,
-        Where exiled Saints in solitude were blest,
-        Where industry the seal of wealth has set
-        Amid the peaceful vales of Deseret,
-        Unheeding still the fiercest blasts that blow,
-        With tops encrusted by eternal snow,
-        The tow’ring peaks that shield the tender sod
-        Stand, types of freedom reared by nature’s God.
-        4.
-        The wilderness, that naught before would yield,
-        Is now become a fertile, fruitful field.
-        Where roamed at will the fearless Indian band,
-        The templed cities of the Saints now stand.
-        And sweet religion in its purity
-        Invites all men to its security.
-        There is my home, the spot I love so well,
-        Whose worth and beauty pen nor tongue can tell.`
+        "id": "RXrhLw_GO8M"
     },
     "38": {
         "title": "(#38) Come, All Ye Saints of Zion - LDS Hymns #38 (organ instrumental)",
-        "id": "tY4V9e60Mh8",
-        "lyrics": `
-        1.
-        Come, all ye Saints of Zion,
-        And let us praise the Lord;
-        His ransomed are returning,
-        According to his word.
-        In sacred song and gladness
-        They walk the narrow way
-        And thank the Lord who brought them
-        To see the latter day.
-        2.
-        Come, ye dispersed of Judah,
-        Join in the theme and sing
-        With harmony unceasing
-        The praises of our King,
-        Whose arm is now extended,
-        On which the world may gaze,
-        To gather up the righteous
-        In these the latter days.
-        3.
-        Rejoice, rejoice, O Israel,
-        And let your joys abound!
-        The voice of God shall reach you
-        Wherever you are found
-        And call you back from bondage,
-        That you may sing his praise
-        In Zion and Jerusalem,
-        In these the latter days.
-        4.
-        Then gather up for Zion,
-        Ye Saints thruout the land,
-        And clear the way before you,
-        As God shall give command.
-        Tho wicked men and devils
-        Exert their pow’r, ’tis vain,
-        Since He who is eternal
-        Has said you shall obtain.`
+        "id": "tY4V9e60Mh8"
     },
     "39": {
         "title": "(#39) O Saints of Zion - LDS Hymns #39 (organ instrumental)",
-        "id": "UNBUnfIwBjs",
-        "lyrics": `
-        1.
-        O Saints of Zion, hear the voice
-        Of Him from courts on high.
-        Prepare the pathway of the Lord;
-        His reign on earth is nigh.
-        Prepare the supper of the Lamb;
-        Invite the world to dine.
-        Behold, the mighty Bridegroom comes
-        In majesty divine.
-        2.
-        Entreat the Lord in humble prayer
-        That all the sons of men
-        His righteous kingdom will receive
-        And shout the glad “amen.”
-        The sacred keys are now restored;
-        Declare the gospel plan.
-        Make known the wondrous words of truth
-        Revealed again to man.
-        3.
-        Behold, the glory of the Lord
-        Sets Zion’s mount aglow,
-        For Zion is an ensign pure;
-        All nations to her flow.
-        O Saints of Zion, tread the paths
-        Your faithful fathers trod.
-        Lift up your hearts in gratitude
-        And serve the living God!`
+        "id": "UNBUnfIwBjs"
     },
     "40": {
         "title": "(#40) Arise, O Glorious Zion - LDS Hymns #40 (organ instrumental)",
-        "id": "_7a2-OnfYMo",
-        "lyrics": `
-        1.
-        Arise, O glorious Zion,
-        Thou joy of latter days,
-        Whom countless Saints rely on
-        To gain a resting place.
-        Arise and shine in splendor
-        Amid the world’s deep night,
-        For God, thy sure defender,
-        Is now thy life and light.
-        2.
-        From Zion’s favored dwelling
-        The gospel issues forth,
-        The covenant revealing
-        To gather all the earth;
-        And Saints, the message bringing
-        To all the sons of men,
-        With the redeemed shall, singing,
-        To Zion come again.
-        3.
-        Thru painful tribulation
-        We walk the narrow road
-        And battle with temptation
-        To gain the blest abode.
-        But patient, firm endurance,
-        With glory in our view,
-        The Spirit’s bright assurance
-        Will bring us conq’rors through.
-        4.
-        Oh, grant, Eternal Father,
-        That we may faithful be,
-        With all the just to gather,
-        And thy salvation see!
-        Then, with the hosts of heaven,
-        We’ll sing th’immortal theme:
-        To him be glory given
-        Whose blood did us redeem.`
+        "id": "_7a2-OnfYMo"
     },
     "41": {
         "title": "(#41) Let Zion in Her Beauty Rise - LDS Hymns #41 (organ instrumental)",
@@ -2456,7 +1278,7 @@
         "title": "(#327) Go, Ye Messengers of Heaven (LDS Hymns - organ instrumental)",
         "id": "cF2Am5dxDis"
     },
-    "330": {
+   "330": {
         "title": "(#330) See the Mighty Angel Flying (LDS Hymns - organ instrumental)",
         "id": "6bzXkwBbwJ4"
     },

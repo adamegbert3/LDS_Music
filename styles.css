@@ -1,10 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LDS Organ Hymns</title>
-    <style>
         /* --- CSS STYLES --- */
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -117,88 +110,109 @@
             .main-container { height: auto; flex-direction: column; }
             .list-section { height: 400px; }
         }
-    </style>
-</head>
-<body>
+        button {
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background: #f0f0f0;
+    transition: background 0.2s;
+}
+button:hover { background: #e5e5e5; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
 
-    <h1>LDS Hymn Index</h1>
-    <p class="subtitle">Organ Accompaniment & Lyrics</p>
+/* Random Button specifically */
+.random-btn {
+    margin-left: 10px;
+    background-color: #e3f2fd;
+    border-color: #90caf9;
+    color: #1565c0;
+}
+.random-btn:hover { background-color: #bbdefb; }
 
-    <div class="main-container">
-        <div class="player-section">
-            <div class="video-container">
-                <iframe id="player" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-            </div>
-            <div id="lyrics-display" class="lyrics-box">
-                <span class="no-lyrics">Select a hymn to see lyrics...</span>
-            </div>
-        </div>
+/* Search wrapper update to fit button */
+.search-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
 
-        <div class="list-section">
-            <div class="search-wrapper">
-                <input type="text" id="searchInput" placeholder="Search by number or title..." onkeyup="filterHymns()">
-            </div>
-            <div id="hymn-list"></div>
-        </div>
-    </div>
+/* --- MODAL (PROJECTOR MODE) STYLES --- */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000; /* Sit on top of everything */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); /* Dark background */
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(5px);
+}
 
-    <script src="hymns.js"></script>
+.modal-content {
+    color: #fff;
+    font-size: 3rem; /* BIG TEXT */
+    line-height: 1.4;
+    text-align: center;
+    white-space: pre-wrap;
+    max-width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    font-weight: 600;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    font-family: "Times New Roman", Times, serif; /* Hymnbook style font */
+}
 
-    <script>
-        // Check if data loaded correctly
-        if (typeof hymnMap === 'undefined') {
-            alert("Error: Could not load hymns.js! Make sure the file is in the same folder.");
-        }
+/* Close Button (X) */
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1001;
+}
+.close-modal:hover { color: #ccc; }
 
-        const listContainer = document.getElementById('hymn-list');
-        const searchInput = document.getElementById('searchInput');
-        const player = document.getElementById('player');
-        const lyricsDisplay = document.getElementById('lyrics-display');
+/* --- SCRIPTURE / INFO BOX --- */
+.info-container {
+    background-color: #f0f8ff; /* AliceBlue */
+    border-left: 5px solid #0071e3; /* Blue accent */
+    padding: 15px;
+    border-radius: 8px;
+    /* No margin-top if you want it flush, or add margin if you want space */
+    margin-top: 10px; 
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    font-size: 0.85rem;
+    color: #555;
+    line-height: 1.4;
+}
 
-        // --- INITIAL RENDER ---
-        renderList(hymnMap);
+.info-icon {
+    font-size: 1.2rem;
+    margin-top: -2px; /* Slight alignment tweak */
+}
+.trivia-container {
+    background-color: #fff8e1; /* Light yellow */
+    border-left: 5px solid #ffc107; /* Gold bar */
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
 
-        // --- FUNCTIONS ---
-        function renderList(map, filter = "") {
-            listContainer.innerHTML = "";
-            const filterText = filter.toLowerCase();
-            const sortedKeys = Object.keys(map).sort((a, b) => parseInt(a) - parseInt(b));
-
-            sortedKeys.forEach(key => {
-                const hymn = map[key];
-                const displayText = hymn.title;
-
-                if (displayText.toLowerCase().includes(filterText) || key.includes(filterText)) {
-                    const item = document.createElement('div');
-                    item.className = 'hymn-item';
-                    item.innerText = displayText;
-                    item.onclick = () => playHymn(key);
-                    listContainer.appendChild(item);
-                }
-            });
-        }
-
-        function filterHymns() {
-            renderList(hymnMap, searchInput.value);
-        }
-
-        function playHymn(key) {
-            const hymn = hymnMap[key];
-            player.src = `https://www.youtube.com/embed/${hymn.id}?autoplay=1&rel=0`;
-
-            if (hymn.lyrics) {
-                lyricsDisplay.innerText = hymn.lyrics;
-                lyricsDisplay.classList.remove('no-lyrics');
-            } else {
-                lyricsDisplay.innerHTML = `<span class="no-lyrics">Lyrics not added for this hymn yet.<br>Add them in hymns.js!</span>`;
-            }
-
-            const allItems = document.querySelectorAll('.hymn-item');
-            allItems.forEach(item => {
-                item.classList.remove('active');
-                if(item.innerText.includes(`(#${key})`)) item.classList.add('active');
-            });
-        }
-    </script>
-</body>
-</html>
+/* Mobile adjustment for modal */
+@media (max-width: 768px) {
+    .modal-content { font-size: 1.8rem; }
+}
